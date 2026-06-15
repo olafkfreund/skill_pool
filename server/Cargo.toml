@@ -54,7 +54,7 @@ rand = "0.8"
 # us a single shared client with auto-reconnect; `tokio-rustls-comp`
 # pulls in `tls-rustls` + the tokio adapter so `rediss://` URLs work
 # without OpenSSL (consistent with sqlx + reqwest above).
-redis = { version = "0.27", default-features = false, features = [
+redis = { version = "1.2", default-features = false, features = [
     "tokio-comp",
     "tokio-rustls-comp",
     "connection-manager",
