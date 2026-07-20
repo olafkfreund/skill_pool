@@ -16,29 +16,29 @@
     "lint": "prettier --check ."
   },
   "devDependencies": {
-    "@sveltejs/adapter-node": "^5.2.12",
-    "@sveltejs/kit": "^2.62.0",
-    "@sveltejs/vite-plugin-svelte": "^7.1.2",
-    "@tailwindcss/vite": "^4.0.0",
+    "@sveltejs/adapter-node": "^5.5.7",
+    "@sveltejs/kit": "^2.70.1",
+    "@sveltejs/vite-plugin-svelte": "^7.2.0",
+    "@tailwindcss/vite": "^4.3.3",
     "@testing-library/jest-dom": "^6.9.1",
-    "@testing-library/svelte": "^5.3.1",
+    "@testing-library/svelte": "^5.4.2",
     "@types/node": "^25.9.0",
-    "@vitest/ui": "^4.1.8",
-    "axe-core": "^4.12.0",
-    "happy-dom": "^20.9.0",
-    "prettier": "^3.4.2",
-    "prettier-plugin-svelte": "^4.1.0",
-    "prettier-plugin-tailwindcss": "^0.8.0",
-    "svelte": "^5.56.1",
-    "svelte-check": "^4.5.0",
+    "@vitest/ui": "^4.1.10",
+    "axe-core": "^4.12.1",
+    "happy-dom": "^20.11.0",
+    "prettier": "^3.9.5",
+    "prettier-plugin-svelte": "^4.1.1",
+    "prettier-plugin-tailwindcss": "^0.8.1",
+    "svelte": "^5.56.7",
+    "svelte-check": "^4.7.3",
     "tailwindcss": "^4.0.0",
     "typescript": "^6.0.3",
-    "vite": "^8.0.16",
+    "vite": "^8.1.5",
     "vitest": "^4.1.6"
   },
   "dependencies": {
-    "@lucide/svelte": "^1.17.0",
-    "marked": "^18.0.4",
-    "monaco-editor": "^0.55.1"
+    "@lucide/svelte": "^1.25.0",
+    "marked": "^18.0.6",
+    "monaco-editor": "^0.56.0"
   }
 }
